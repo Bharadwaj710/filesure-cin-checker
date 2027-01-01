@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.npm-cache/
+.env*
+coverage/
+*.log
+*.tsbuildinfo
+.vite/
+.DS_Store
+Thumbs.db
