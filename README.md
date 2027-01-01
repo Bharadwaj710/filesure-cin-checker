@@ -2,7 +2,7 @@
 
 Check Indian company and limited liability partnership identifiers in batches. Paste one per line or load the sample, then select **Check identifiers**.
 
-**Live demo** · [Production URL pending](#deployment) (placeholder)
+**Live demo** · [https://filesure-cin-checker-phi.vercel.app/](https://filesure-cin-checker-phi.vercel.app/)
 
 ## What the checker reports
 
@@ -48,4 +48,4 @@ For Vercel use the Vite preset, repository root (`.`), Node 24.x, `npm ci`, `npm
 
 The [domain research](docs/DOMAIN_RESEARCH.md) documents the government ASI 2015–16 manual, MCA records and the 2009 LLP list. Some geographic labels are provisional or historical. Disputed aliases remain unresolved. See the [validation policy](docs/VALIDATION_POLICY.md) and [architecture](docs/ARCHITECTURE.md).
 
-At 100,000 rows, input, progress, cancellation and CSV export can visibly pause. The [audit and performance measurements](docs/AUDIT_RESOLUTION.md) describe the browser tests and limitations. See also the [desktop](docs/ui-1280.png) and [mobile](docs/ui-390.png) examples.
+At 100,000 rows, input, progress, cancellation and CSV export can visibly pause. The [audit and performance measurements](docs/AUDIT_RESOLUTION.md) describe the browser tests and limitations. See also the local preview [desktop](docs/ui-1280.png) and [mobile](docs/ui-390.png) examples, and the verified [production desktop](docs/production-desktop.png), [production mobile empty](docs/production-mobile-empty.png) and [production mobile results](docs/production-mobile-results.png) captures from [the live site](https://filesure-cin-checker-phi.vercel.app/).
